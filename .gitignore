@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# Build artifacts
+*.skill
+*.zip
+
+# Test inputs / outputs (don't commit anyone's manuscripts)
+*.docx
+*-refmatch.md
+/tmp/
